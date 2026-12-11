@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Orbitae — 3D &amp; Interactive Studio</title>
+<meta name="description" content="Orbitae is an independent studio making 3D worlds and interactive websites for brands that want to be remembered.">
+<meta name="theme-color" content="#eeece6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/sections.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body class="is-loading">
+
+<div class="loader" id="loader">
+  <div class="loader__brand">orbitae</div>
+  <div class="loader__count"><span id="loaderNum">000</span><i>%</i></div>
+  <div class="loader__bar"><b id="loaderBar"></b></div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Orbitae home">
+    <svg viewBox="0 0 32 32" width="30" height="30"><circle cx="16" cy="16" r="5" fill="currentColor"/><ellipse cx="16" cy="16" rx="14" ry="6" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(-28 16 16)"/></svg>
+    <span>orbitae</span>
+  </a>
+  <a href="#contact" class="nav__talk">Let's talk</a>
+  <button class="nav__menu" id="menuBtn" aria-expanded="false" aria-controls="menu"><span></span><span></span><em>Menu</em></button>
+</header>
+
+<nav class="menu" id="menu" aria-hidden="true">
+  <div class="menu__inner">
+    <a href="#top" data-close><span>01</span>Home</a>
+    <a href="#about" data-close><span>02</span>Approach</a>
+    <a href="#work" data-close><span>03</span>Projects</a>
+    <a href="#process" data-close><span>04</span>Process</a>
+    <a href="#contact" data-close><span>05</span>Contact</a>
+  </div>
+  <div class="menu__foot"><span>Bristol-free, remote-first</span><span>hello@orbitae.studio</span></div>
+</nav>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <p class="tag">(3D &amp; interactive studio)</p>
+    <h1 class="hero__title" data-split>We build digital worlds people want to touch</h1>
+    <div class="hero__foot">
+      <span class="scroll-hint"><i></i>scroll to explore</span>
+      <span class="hero__meta">Est. 2019 · Remote · 14 makers</span>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <p class="tag">(approach)</p>
+    <h2 class="big" data-reveal>Bold ideas, rendered in real time.</h2>
+    <div class="about__cols">
+      <p data-reveal>We blend art direction, motion, 3D and engineering into one team. No hand-offs, no flat mock-ups: every idea is prototyped in the browser before we fall in love with it.</p>
+      <p data-reveal>From product launches to full brand worlds, we make websites that run at sixty frames a second and still load fast on a mid-range phone.</p>
+      <a href="#work" class="pill" data-reveal>See our work <i>→</i></a>
+    </div>
+    <ul class="stats">
+      <li><b data-count="86">0</b><span>launches shipped</span></li>
+      <li><b data-count="31">0</b><span>industry awards</span></li>
+      <li><b data-count="12">0</b><span>countries reached</span></li>
+      <li><b data-count="60">0</b><span>fps, always</span></li>
+    </ul>
+  </section>
+
+  <section class="work" id="work">
+    <div class="work__head">
+      <p class="tag">(selected work)</p>
+      <h2 class="big">Featured projects</h2>
+    </div>
+    <ol class="work__list" id="workList"></ol>
+    <div class="peek" id="peek" aria-hidden="true"><div class="peek__art" id="peekArt"></div><span id="peekTitle"></span></div>
+  </section>
+
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee__row"><span>Concept — Motion — 3D — WebGL — Brand — Code — Sound — </span><span>Concept — Motion — 3D — WebGL — Brand — Code — Sound — </span></div>
+  </section>
+
+  <section class="process" id="process">
+    <p class="tag">(process)</p>
+    <h2 class="big" data-reveal>Four steps from spark to launch.</h2>
+    <div class="steps" id="steps"></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <p class="tag">(say hello)</p>
+    <h2 class="huge" data-reveal>Is your big idea ready to go wild?</h2>
+    <form class="mail" id="mailForm">
+      <input type="email" id="mailInput" placeholder="you@company.com" required aria-label="Your email">
+      <button type="submit">Let's work together <i>→</i></button>
+    </form>
+    <p class="mail__ok" id="mailOk" hidden>Thank you — we'll reply within one working day.</p>
+    <div class="foot">
+      <div><h4>Studio</h4><p>Remote-first<br>Studio hub: Lisbon, PT</p></div>
+      <div><h4>Social</h4><p><a href="#top">Twitter / X</a><br><a href="#top">Instagram</a><br><a href="#top">LinkedIn</a></p></div>
+      <div><h4>Enquiries</h4><p>hello@orbitae.studio<br>new@orbitae.studio</p></div>
+      <div class="foot__end"><span>©2026 Orbitae Studio</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
